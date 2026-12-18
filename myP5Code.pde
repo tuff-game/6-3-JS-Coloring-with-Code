@@ -13,12 +13,16 @@ void draw(){
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
   
   // The ground
+  fill(0,100,0)
   rect(0, 300, 400, 100);  
 
   // The sun
+ 
+ fill(1000, 200, 0)
   ellipse(80, 64, 100, 100);  
 
   // The snowman
+fill()
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
