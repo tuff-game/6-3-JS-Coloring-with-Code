@@ -11,7 +11,7 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  
+  background(0, 100, 1000);
   // The ground
   fill(0,100,0)
   rect(0, 300, 400, 100);  
